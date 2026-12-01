@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>GTA VI — Checklist de Missables (sem spoilers)</title>
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:ital,wght@0,500;0,700;0,800;1,700;1,800&family=Barlow:wght@400;500&display=swap" rel="stylesheet">
+<style>
+:root{--bg1:#1d1040;--bg2:#5a2d86;--bg3:#e8689b;--cream:#f7edc8;--pink:#ff7eb6;--txt:#ebe0f5;--mut:#b9a6d6;--card:rgba(30,14,60,.62);--ln:rgba(255,126,182,.35);color-scheme:dark;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg1:#150a30;--card:rgba(20,8,44,.7)}}
+:root[data-theme="dark"]{--bg1:#150a30;--card:rgba(20,8,44,.7)}
+html{scroll-padding-top:env(safe-area-inset-top,0px)}
+*{box-sizing:border-box}
+body{margin:0;min-height:100vh;color:var(--txt);font:400 16px/1.45 Barlow,system-ui,sans-serif;background:linear-gradient(180deg,var(--bg1),var(--bg2) 45%,var(--bg3)) fixed}
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);background:var(--bg1);z-index:10}
+.wrap{max-width:760px;margin:0 auto;padding:0 16px 48px}
+header{position:relative;padding:34px 0 18px;overflow:hidden}
+.palm{position:absolute;top:0;width:150px;opacity:.4;pointer-events:none}
+.palm.l{left:-40px;transform:scaleX(-1)}.palm.r{right:-30px}
+.kick{font:600 14px 'Barlow Condensed',Impact,sans-serif;letter-spacing:.12em;color:var(--mut);text-transform:uppercase;position:relative}
+h1{margin:4px 0 0;font:800 clamp(60px,18vw,118px)/.9 'Barlow Condensed',Impact,'Arial Narrow',sans-serif;color:var(--cream);text-transform:uppercase;position:relative}
+h1 em{display:block;font-style:italic;color:var(--pink);font-size:.72em;padding-bottom:10px;border-bottom:4px solid var(--pink);border-image:linear-gradient(100deg,var(--pink) 70%,transparent) 1}
+.sub{margin:10px 0 0;color:var(--txt);position:relative}
+nav{position:sticky;top:env(safe-area-inset-top,0px);z-index:9;background:rgba(21,10,48,.9);backdrop-filter:blur(8px);margin:0 -16px;padding:10px 16px;border-bottom:1px solid var(--ln)}
+.bar{height:8px;background:rgba(255,255,255,.14);border-radius:9px;overflow:hidden}
+.bar i{display:block;height:100%;width:0;background:linear-gradient(90deg,var(--pink),#ffd36e);transition:width .3s}
+.pc{display:flex;justify-content:space-between;font:700 15px 'Barlow Condensed',sans-serif;letter-spacing:.06em;margin-bottom:6px;color:var(--cream)}
+.tabs{display:flex;gap:6px;margin-top:10px;overflow-x:auto}
+.tabs button{flex:none;font:700 15px 'Barlow Condensed',sans-serif;letter-spacing:.05em;text-transform:uppercase;color:var(--txt);background:transparent;border:1px solid var(--ln);border-radius:20px;padding:5px 13px;cursor:pointer}
+.tabs button.on{background:var(--pink);color:#2a0e3d;border-color:var(--pink)}
+section{background:var(--card);border:1px solid var(--ln);border-radius:14px;margin-top:18px;padding:16px 16px 6px}
+h2{margin:0;font:800 italic clamp(26px,7vw,36px)/1 'Barlow Condensed',sans-serif;color:var(--pink);text-transform:uppercase;display:flex;justify-content:space-between;align-items:baseline;gap:8px}
+h2 small{font:700 15px 'Barlow Condensed',sans-serif;font-style:normal;color:var(--cream);letter-spacing:.06em}
+.ch{margin:2px 0 8px;color:var(--mut);font-size:14px;letter-spacing:.04em;text-transform:uppercase;font-family:'Barlow Condensed',sans-serif;font-weight:600}
+.pnr{margin:8px 0 10px;padding:8px 12px;border-left:4px solid var(--pink);background:rgba(255,126,182,.12);font-size:14.5px;border-radius:0 8px 8px 0}
+.pnr b{color:var(--cream)}
+label.it{display:flex;gap:12px;padding:11px 0;border-top:1px solid rgba(255,126,182,.18);cursor:pointer}
+label.it input{position:absolute;opacity:0}
+.bx{flex:none;width:22px;height:22px;margin-top:2px;border:2px solid var(--pink);border-radius:6px;display:grid;place-items:center}
+input:checked+.bx{background:var(--pink)}input:checked+.bx::after{content:"✓";color:#2a0e3d;font-weight:800;font-size:15px}
+input:focus-visible+.bx{outline:2px solid var(--cream);outline-offset:2px}
+.t{font:700 19px/1.15 'Barlow Condensed',sans-serif;color:var(--cream);letter-spacing:.02em}
+.t u{text-decoration:none;font:700 11px 'Barlow Condensed',sans-serif;letter-spacing:.09em;text-transform:uppercase;background:rgba(255,126,182,.2);color:var(--pink);border-radius:5px;padding:2px 6px;margin-left:6px;vertical-align:2px}
+.d{margin:3px 0 0;font-size:14.5px;color:var(--txt)}
+input:checked~div{opacity:.45}input:checked~div .t span{text-decoration:line-through}
+ul.nm{margin:8px 0 10px;padding-left:20px;font-size:14.5px}
+ul.nm li{margin:4px 0}
+footer{margin-top:26px;font-size:12.5px;color:var(--mut)}
+[hidden]{display:none!important}
+</style>
+</head>
+<body>
+<div class="wrap">
+<header>
+<svg class="palm l" viewBox="0 0 200 300" aria-hidden="true"><g fill="none" stroke="#12072b" stroke-linecap="round"><path d="M100 300C104 220 96 150 110 80" stroke-width="9"/><path d="M110 80C80 50 40 50 10 90M110 80C90 40 60 20 30 20M110 80C130 40 160 25 195 35M110 80C140 60 170 80 190 120M110 80C100 50 120 20 140 0" stroke-width="7"/></g></svg>
+<svg class="palm r" viewBox="0 0 200 300" aria-hidden="true"><g fill="none" stroke="#12072b" stroke-linecap="round"><path d="M100 300C104 220 96 150 110 80" stroke-width="9"/><path d="M110 80C80 50 40 50 10 90M110 80C90 40 60 20 30 20M110 80C130 40 160 25 195 35M110 80C140 60 170 80 190 120M110 80C100 50 120 20 140 0" stroke-width="7"/></g></svg>
+<div class="kick">Leonida • Grand Theft Auto VI</div>
+<h1>Missables<em>Checklist</em></h1>
+<p class="sub">Tudo que você pode perder para sempre, por capítulo. Sem spoilers de história. Atualizado em 1 dez 2026.</p>
+</header>
+<nav>
+<div class="pc"><span>PROGRESSO</span><span id="pt">0 / 0</span></div>
+<div class="bar"><i id="pb"></i></div>
+<div class="tabs" id="tabs"></div>
+</nav>
+<main id="m"></main>
+<footer>Compilado de VI Field Guide, GTA6 Pocket, ComicBook.com, PowerPyx, GTABase, VGC, MetaForge, Vice e Push Square. Quando as fontes divergem, o item traz o aviso. Guia de fã, sem vínculo com Rockstar Games ou Take-Two. Seu progresso fica salvo apenas neste navegador.</footer>
+</div>
+<script>
+const T={S:"Save",V:"Veículo",C:"Coletável",M:"Missão",R:"Roupa/item",A:"Arma única",D:"Dinheiro"};
+const D=[
+{k:"1",n:"Capítulo 1",s:"Just Like Paradise",p:"<b>Ponto sem volta:</b> Tourist Trap. Último save seguro: antes de Recalibration.",i:[
+["S","Save manual e dinheiro no BuckMe","Antes de Recalibration, salve em um slot só seu. Só a Family Savings (até $5.000) passa para o Cap. 2; o resto do dinheiro zera. A poupança não pode ser sacada depois."],
+["V","Veículos e upgrades do Jason","Somem no fim do capítulo, incluindo os bônus da Ultimate Edition (Dinka Enduro, Crest Kayak, Ganado Retro Build). Use antes e não gaste em mods."],
+["C","5 revistas e livros da casa do Jason","Ashes of Glory (quarto), Lethal By Design e Orca: A Whole Different Animal (sala), Off the Hook (galpão), Body Copy (varanda). Há cópias em outros pontos do mapa, mas as fontes divergem sobre o impacto no 100%. Pegue todas."],
+["C","Macizo Cigars (Pipework)","Pegue a caixa que a Mandy joga na rua ao sair. Baixa prioridade: dá para comprar em qualquer mercado."],
+["M","Meditação na varanda","Depois de Down to Earth, aceite o convite da Lucia. A maioria das fontes diz que não é necessária para o troféu Positive Mental Attitude."],
+["M","Get Shirley’s Rum + Steal the Scooter","Dois favores da vizinha Shirley, exclusivos do Cap. 1. Faça os dois antes de Tourist Trap."],
+["R","Óculos da Lucia (Day Release)","No convés intermediário do iate, antes de descer, fale com o casal na grade no topo da escada."],
+["M","Clock Out","Depois de Day Release a Lucia liga: atenda e chegue de carro ao Key Lento Community Center antes das 16h. A ligação não ocorre em todo save."],
+["R","Ring the Bell! (Cal)","A caminho de Swamped, o Cal manda mensagem: vá ao The Rusty Anchor antes de encontrar o Brian e escolha Give Ride Home. Libera camiseta e boné vendidos só ali. As fontes divergem sobre o momento exato."],
+["M","Find the Lost Drugs","Depois de Buck Me, procure nas 4 áreas dos pântanos. Venda ao Donnie antes de Swamped: ele paga $3.400, contra $2.720 do Brian."],
+["R","Colar da Lucia ($475)","Compre na joalheria depois de Feng Shui e antes de Tourist Trap. No Cap. 2 dá para recuperá-lo pagando a conta da Linda."],
+["R","Jaqueta da Lucia (Andy)","Visite o Andy antes de buscar a Lucia e leve a sacola no porta-malas."],
+["M","Reparos da casa do Jason","Degraus, telhado, grade e parede do quarto: depois de Gone Fishing e antes de buscar a Lucia."],
+["A","Don Gone: H&L .38 e óculos Aviator","Abra o porta-malas do carro do Donnie e pegue o revólver único antes de se livrar dele. Pegue também os óculos dentro do trailer e mantenha no visual até salvar num guarda-roupa."]
+]},
+{k:"2",n:"Capítulo 2",s:"Paradise Lost",p:"<b>Ponto sem volta:</b> Checking Out. Tenha $15.000 em mãos e salve antes dela.",i:[
+["C","2 revistas e livros do Starlet Motel","Help Me Help You Help Me (mesa da recepção) e The Wizard Wang (mesa do refeitório)."],
+["C","Cartas colecionáveis do motel","Victor Maravilla (geladeira da cozinha), Vicki (chão do banheiro do escritório) e Bryson Powers (máquina de lavar da lavanderia). A de Victor é a mais certa de se perder."],
+["M","Wyman e o Dominator","Como Lucia, no estacionamento do motel: acelere o motor quando ele pedir. Rende +3% de Focus e $50."],
+["D","Pagar a conta da Linda cedo","Em Behind on Payments, pague logo na recepção: o valor ($900) sobe se você esperar. Recupera o colar da Lucia."],
+["R","Óculos do Alvan (Missing Person)","Vá à reunião como Jason com a Lucia junto e faça a revista como Jason: a Lucia não consegue pegar o item."]
+]},
+{k:"3",n:"Capítulo 3",s:"Tits Ass Drug Money",p:"<b>Ponto sem volta:</b> The Cartel Heist. Salve e organize tudo antes dela.",i:[
+["C","2 revistas do apartamento Bayside","Passion B.C. (ao lado da banheira) e Two Pricks in the Bush (mesa em frente à TV)."],
+["V","Growler rosa da Vanessa","Desbloqueie o laptop no apartamento (pistas: “Muffins”, uma rainha e o número 15), leia as mensagens e abra a garagem em La Perle com o código 92665. Depois do capítulo o código deixa de funcionar."],
+["M","Race Against Yago","Alguns dias de jogo depois de Bumper to Bumper, vá ao encontro em Salton enquanto a ampulheta estiver no mapa. Paga cerca de $3.800 e libera a missão seguinte da linha."],
+["M","Dubious Provenance (Halifax)","Aceite a oferta. Se recusar, ligue para ele antes do fim do capítulo. As partes 2 e 3 rendem cerca de $2.500, o Hustler ’32 e o relógio Crowex Octane “Bobby Ambrose”."],
+["M","Post do 1010 no Snapmatic","No começo do capítulo, abra o post do artista 1010 sobre a colaboração com a Grotti. Fotografe os 5 murais antes de Sinfrontera National Bank: depois disso o post some."],
+["A","Monty’s 1992 (The Missing Link)","Após a briga, mate o primeiro inimigo e volte à sala das fotos: a pistola única está no chão."],
+["A","Gil’s Kalinga .50 + $1.500 (Safe Word)","No treino de arrombar cofre, não encerre antes de concluir as 3 etapas: furar, guiar o cabo e segurar a porta."],
+["D","Boobie’s bricks (Bricked Up)","Pegue a bolsa vermelha no fim da mesa da primeira sala antes de sair: $3.500 e o bônus Professional."],
+["M","No Paws Clause","À noite, se a polícia cercar um sujeito fantasiado perto do Bayside (Mirimar Drive), dê carona a ele. Libera a Furry DW-9."],
+["M","Cenas opcionais no clube","Antes de encontrar o Dimez, gire o dial de graves da pista para uma apresentação e confira a conversa no camarote VIP do térreo."]
+]},
+{k:"4",n:"Capítulo 4",s:"Vice City, Baby",p:"<b>Ponto sem volta:</b> Sunset (recado na recepção do Y Hotel). Termine o free roam e salve antes de pegar o recado.",i:[
+["M","Bad Driver!","Depois de Party Hard, a Andrea manda você a um bar em Millport. Faça antes de Power Play. A escolha dá recompensas diferentes: $20.000 na hora ou um carro depois."],
+["M","This Is a Free Call From… (Shayna)","Só com a Lucia, com prazo. Vá ao ponto assim que a ampulheta aparecer (também pode surgir no Cap. 3)."],
+["A","Pete’s KZ-59 (Passing the Torch)","Como Jason no Sundown Private Airfield: porta vermelha do hangar, sala dos fundos. Faça as entregas do Pete enquanto estiverem disponíveis; elas têm prazo."],
+["A","Francisco’s LMG-6 (VCIA Takedown)","No último tiroteio, quando voltar a controlar o Jason, pegue a arma no chão antes de entrar na van."],
+["M","Atividades em dupla","De Making Gainz até VCIA Takedown, Jason e Lucia não podem aparecer juntos em público. Faça o que for em dupla antes de Making Gainz."],
+["D","Ter $75.000 depois de Party Hard","O escritório de advocacia cobra a taxa pelo app BuckMe, e a história só avança quando você paga."]
+]},
+{k:"5",n:"Capítulo 5",s:"Reta final",p:"Nenhum item exclusivo se perde aqui, e o free roam continua depois dos créditos.",i:[
+["S","Save antes das duas últimas missões","Sem replay de missões, o save manual é a única forma de voltar e ver outro final. Use slots diferentes."]
+]},
+{k:"G",n:"Em qualquer capítulo",s:"Regras gerais",p:"",i:[
+["S","Sem replay de missões","São 15 slots de save manual. Salve no começo e no fim de cada capítulo, sem sobrescrever."],
+["M","Missões com ampulheta","Ações com ampulheta no mapa expiram. Faça assim que aparecerem. Nenhum troféu depende delas."],
+["A","Capri Cops (By Invitation Only)","Encontro em Capri: se os policiais corruptos prenderem você no Beacon Circle (ou se você se render com 1 ou 2 estrelas), recupere seu equipamento no porta-malas da viatura e pegue a CPD Moreland 850 exclusiva. Só vale durante a missão."]
+]}
+];
+const NM=["Mergulho do Kenton: volta depois e continua aberto após a história.","Piscina do Delights Cabaret: se perder o adversário, o clube reabre mais à frente.","Fazenda McKittrick (Kyle): dá para retomar a linha se algo der errado.","Troféus: só A Long Road (100%) é apontado por uma fonte como possível perda, caso você pule mais de 4 das 9 revistas e livros iniciais. Outras fontes dizem que nada do 100% se perde."];
+let st={};try{st=JSON.parse(localStorage.getItem("gta6m")||"{}")}catch(e){}
+const sv=()=>{try{localStorage.setItem("gta6m",JSON.stringify(st))}catch(e){}};
+const m=document.getElementById("m"),tb=document.getElementById("tabs");
+let tot=0;
+D.forEach(d=>{
+ const s=document.createElement("section");s.id="s"+d.k;s.dataset.k=d.k;
+ let h=`<h2><span>${d.n}</span><small data-c="${d.k}"></small></h2><div class="ch">${d.s}</div>`;
+ if(d.p)h+=`<div class="pnr">${d.p}</div>`;
+ d.i.forEach((x,j)=>{const id=d.k+j;tot++;
+  h+=`<label class="it"><input type="checkbox" data-id="${id}" data-k="${d.k}"${st[id]?" checked":""}><span class="bx"></span><div><div class="t"><span>${x[1]}</span><u>${T[x[0]]}</u></div><p class="d">${x[2]}</p></div></label>`});
+ s.innerHTML=h;m.appendChild(s)});
+const n=document.createElement("section");n.dataset.k="G";
+n.innerHTML=`<h2><span>Pode relaxar</span></h2><div class="ch">Parece perdível, mas não é</div><ul class="nm">${NM.map(x=>`<li>${x}</li>`).join("")}</ul>`;m.appendChild(n);
+function upd(){
+ let a=0;const c={};
+ document.querySelectorAll("input[data-id]").forEach(i=>{const k=i.dataset.k;c[k]=c[k]||[0,0];c[k][1]++;if(i.checked){a++;c[k][0]++}});
+ document.getElementById("pt").textContent=a+" / "+tot;
+ document.getElementById("pb").style.width=(tot?a/tot*100:0)+"%";
+ document.querySelectorAll("small[data-c]").forEach(e=>{const v=c[e.dataset.c]||[0,0];e.textContent=v[0]+"/"+v[1]})}
+m.addEventListener("change",e=>{if(e.target.dataset.id){st[e.target.dataset.id]=e.target.checked?1:0;sv();upd()}});
+[["all","Todos"],...D.map(d=>[d.k,d.k==="G"?"Geral":"Cap. "+d.k])].forEach((f,i)=>{
+ const b=document.createElement("button");b.textContent=f[1];if(!i)b.className="on";
+ b.onclick=()=>{tb.querySelectorAll("button").forEach(x=>x.className="");b.className="on";
+  m.querySelectorAll("section").forEach(s=>s.hidden=!(f[0]==="all"||s.dataset.k===f[0]));window.scrollTo({top:0})};
+ tb.appendChild(b)});
+upd();
+</script>
+</body>
+</html>
